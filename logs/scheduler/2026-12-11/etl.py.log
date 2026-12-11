@@ -1,0 +1,1568 @@
+[2026-12-11T14:25:59.646+0000] {processor.py:186} INFO - Started process (PID=363) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:25:59.648+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:25:59.652+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:25:59.652+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:26:00.258+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:26:00,258 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:26:00.262+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:26:00.258+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:26:00.263+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:26:00,263 | WARNING | Some records have missing merchant names
+[2026-12-11T14:26:00.263+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:26:00.263+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:26:00.264+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:26:00,264 | ERROR | Database connection failed
+[2026-12-11T14:26:00.265+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:26:00.264+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:26:00.266+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:26:00,266 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:26:00.267+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:26:00.266+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:26:00.268+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:26:00.279+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.640 seconds
+[2026-12-11T14:26:30.581+0000] {processor.py:186} INFO - Started process (PID=375) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:26:30.584+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:26:30.589+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:26:30.588+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:26:31.245+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:26:31,245 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:26:31.246+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:26:31.245+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:26:31.247+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:26:31,247 | WARNING | Some records have missing merchant names
+[2026-12-11T14:26:31.248+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:26:31.247+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:26:31.249+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:26:31,249 | ERROR | Database connection failed
+[2026-12-11T14:26:31.250+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:26:31.249+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:26:31.251+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:26:31,251 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:26:31.253+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:26:31.251+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:26:31.254+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:26:31.267+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.698 seconds
+[2026-12-11T14:27:01.707+0000] {processor.py:186} INFO - Started process (PID=387) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:27:01.708+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:27:01.712+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:27:01.712+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:27:02.757+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:27:02,756 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:27:02.758+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:27:02.756+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:27:02.759+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:27:02,759 | WARNING | Some records have missing merchant names
+[2026-12-11T14:27:02.760+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:27:02.759+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:27:02.760+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:27:02,760 | ERROR | Database connection failed
+[2026-12-11T14:27:02.761+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:27:02.760+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:27:02.762+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:27:02,762 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:27:02.763+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:27:02.762+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:27:02.764+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:27:02.778+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 1.079 seconds
+[2026-12-11T14:27:33.207+0000] {processor.py:186} INFO - Started process (PID=399) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:27:33.209+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:27:33.214+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:27:33.213+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:27:34.155+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:27:34,155 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:27:34.156+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:27:34.155+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:27:34.157+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:27:34,157 | WARNING | Some records have missing merchant names
+[2026-12-11T14:27:34.158+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:27:34.157+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:27:34.159+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:27:34,159 | ERROR | Database connection failed
+[2026-12-11T14:27:34.161+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:27:34.159+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:27:34.162+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:27:34,161 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:27:34.163+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:27:34.161+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:27:34.166+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:27:34.182+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.986 seconds
+[2026-12-11T14:28:04.366+0000] {processor.py:186} INFO - Started process (PID=411) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:28:04.368+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:28:04.372+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:28:04.371+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:28:04.896+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:28:04,896 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:28:04.897+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:28:04.896+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:28:04.897+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:28:04,897 | WARNING | Some records have missing merchant names
+[2026-12-11T14:28:04.898+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:28:04.897+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:28:04.899+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:28:04,899 | ERROR | Database connection failed
+[2026-12-11T14:28:04.900+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:28:04.899+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:28:04.900+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:28:04,900 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:28:04.901+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:28:04.900+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:28:04.902+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:28:04.913+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.555 seconds
+[2026-12-11T14:28:35.164+0000] {processor.py:186} INFO - Started process (PID=423) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:28:35.166+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:28:35.170+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:28:35.170+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:28:35.984+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:28:35,984 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:28:35.985+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:28:35.984+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:28:35.985+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:28:35,985 | WARNING | Some records have missing merchant names
+[2026-12-11T14:28:35.986+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:28:35.985+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:28:35.987+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:28:35,987 | ERROR | Database connection failed
+[2026-12-11T14:28:35.988+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:28:35.987+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:28:35.990+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:28:35,990 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:28:35.991+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:28:35.990+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:28:35.992+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:28:36.003+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.846 seconds
+[2026-12-11T14:29:06.239+0000] {processor.py:186} INFO - Started process (PID=435) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:29:06.241+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:29:06.244+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:29:06.244+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:29:06.815+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:29:06,814 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:29:06.816+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:29:06.814+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:29:06.816+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:29:06,816 | WARNING | Some records have missing merchant names
+[2026-12-11T14:29:06.817+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:29:06.816+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:29:06.818+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:29:06,818 | ERROR | Database connection failed
+[2026-12-11T14:29:06.818+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:29:06.818+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:29:06.819+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:29:06,819 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:29:06.820+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:29:06.819+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:29:06.821+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:29:06.832+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.601 seconds
+[2026-12-11T14:29:37.071+0000] {processor.py:186} INFO - Started process (PID=451) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:29:37.073+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:29:37.081+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:29:37.080+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:29:37.657+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:29:37,656 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:29:37.657+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:29:37.656+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:29:37.658+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:29:37,658 | WARNING | Some records have missing merchant names
+[2026-12-11T14:29:37.659+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:29:37.658+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:29:37.659+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:29:37,659 | ERROR | Database connection failed
+[2026-12-11T14:29:37.660+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:29:37.659+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:29:37.661+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:29:37,661 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:29:37.662+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:29:37.661+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:29:37.662+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:29:37.674+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.616 seconds
+[2026-12-11T14:30:08.041+0000] {processor.py:186} INFO - Started process (PID=463) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:30:08.043+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:30:08.047+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:30:08.046+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:30:08.695+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:30:08,694 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:30:08.696+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:30:08.694+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:30:08.696+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:30:08,696 | WARNING | Some records have missing merchant names
+[2026-12-11T14:30:08.697+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:30:08.696+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:30:08.698+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:30:08,698 | ERROR | Database connection failed
+[2026-12-11T14:30:08.698+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:30:08.698+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:30:08.699+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:30:08,699 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:30:08.700+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:30:08.699+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:30:08.700+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:30:08.712+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.676 seconds
+[2026-12-11T14:30:38.951+0000] {processor.py:186} INFO - Started process (PID=475) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:30:38.953+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:30:38.957+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:30:38.956+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:30:39.467+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:30:39,467 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:30:39.468+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:30:39.467+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:30:39.468+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:30:39,468 | WARNING | Some records have missing merchant names
+[2026-12-11T14:30:39.469+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:30:39.468+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:30:39.469+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:30:39,469 | ERROR | Database connection failed
+[2026-12-11T14:30:39.470+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:30:39.469+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:30:39.471+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:30:39,471 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:30:39.471+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:30:39.471+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:30:39.472+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:30:39.482+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.540 seconds
+[2026-12-11T14:31:09.655+0000] {processor.py:186} INFO - Started process (PID=487) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:31:09.657+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:31:09.660+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:31:09.660+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:31:10.175+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:31:10,175 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:31:10.176+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:31:10.175+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:31:10.177+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:31:10,177 | WARNING | Some records have missing merchant names
+[2026-12-11T14:31:10.178+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:31:10.177+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:31:10.178+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:31:10,178 | ERROR | Database connection failed
+[2026-12-11T14:31:10.179+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:31:10.178+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:31:10.179+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:31:10,179 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:31:10.180+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:31:10.179+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:31:10.181+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:31:10.198+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.549 seconds
+[2026-12-11T14:31:40.415+0000] {processor.py:186} INFO - Started process (PID=499) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:31:40.417+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:31:40.420+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:31:40.420+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:31:40.940+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:31:40,939 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:31:40.940+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:31:40.939+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:31:40.941+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:31:40,941 | WARNING | Some records have missing merchant names
+[2026-12-11T14:31:40.942+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:31:40.941+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:31:40.942+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:31:40,942 | ERROR | Database connection failed
+[2026-12-11T14:31:40.943+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:31:40.942+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:31:40.943+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:31:40,943 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:31:40.944+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:31:40.943+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:31:40.944+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:31:40.955+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.547 seconds
+[2026-12-11T14:32:06.370+0000] {processor.py:186} INFO - Started process (PID=511) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:32:06.372+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:32:06.376+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:32:06.375+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:32:06.992+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:32:06,991 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:32:06.993+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:32:06.991+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:32:06.993+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:32:06,993 | WARNING | Some records have missing merchant names
+[2026-12-11T14:32:06.994+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:32:06.993+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:32:06.995+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:32:06,995 | ERROR | Database connection failed
+[2026-12-11T14:32:06.996+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:32:06.995+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:32:06.997+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:32:06,996 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:32:06.997+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:32:06.996+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:32:06.998+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:32:07.010+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.649 seconds
+[2026-12-11T14:32:16.173+0000] {processor.py:186} INFO - Started process (PID=517) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:32:16.175+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:32:16.179+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:32:16.179+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:32:16.778+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:32:16,778 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:32:16.779+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:32:16.778+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:32:16.780+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:32:16,780 | WARNING | Some records have missing merchant names
+[2026-12-11T14:32:16.780+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:32:16.780+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:32:16.781+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:32:16,781 | ERROR | Database connection failed
+[2026-12-11T14:32:16.782+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:32:16.781+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:32:16.783+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:32:16,783 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:32:16.783+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:32:16.783+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:32:16.784+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:32:16.796+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.631 seconds
+[2026-12-11T14:32:47.344+0000] {processor.py:186} INFO - Started process (PID=529) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:32:47.346+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:32:47.350+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:32:47.349+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:32:47.869+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:32:47,869 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:32:47.870+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:32:47.869+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:32:47.870+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:32:47,870 | WARNING | Some records have missing merchant names
+[2026-12-11T14:32:47.871+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:32:47.870+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:32:47.871+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:32:47,871 | ERROR | Database connection failed
+[2026-12-11T14:32:47.872+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:32:47.871+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:32:47.873+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:32:47,872 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:32:47.873+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:32:47.872+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:32:47.874+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:32:47.884+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.547 seconds
+[2026-12-11T14:33:18.160+0000] {processor.py:186} INFO - Started process (PID=541) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:33:18.162+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:33:18.166+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:33:18.165+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:33:18.749+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:33:18,749 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:33:18.751+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:33:18.749+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:33:18.752+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:33:18,752 | WARNING | Some records have missing merchant names
+[2026-12-11T14:33:18.753+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:33:18.752+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:33:18.754+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:33:18,754 | ERROR | Database connection failed
+[2026-12-11T14:33:18.755+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:33:18.754+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:33:18.756+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:33:18,755 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:33:18.757+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:33:18.755+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:33:18.758+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:33:18.769+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.619 seconds
+[2026-12-11T14:33:48.931+0000] {processor.py:186} INFO - Started process (PID=553) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:33:48.933+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:33:48.936+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:33:48.936+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:33:49.478+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:33:49,478 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:33:49.479+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:33:49.478+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:33:49.480+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:33:49,480 | WARNING | Some records have missing merchant names
+[2026-12-11T14:33:49.481+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:33:49.480+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:33:49.482+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:33:49,482 | ERROR | Database connection failed
+[2026-12-11T14:33:49.483+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:33:49.482+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:33:49.483+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:33:49,483 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:33:49.484+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:33:49.483+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:33:49.485+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:33:49.496+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.572 seconds
+[2026-12-11T14:34:19.651+0000] {processor.py:186} INFO - Started process (PID=569) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:34:19.653+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:34:19.657+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:34:19.656+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:34:20.195+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:34:20,195 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:34:20.196+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:34:20.195+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:34:20.197+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:34:20,197 | WARNING | Some records have missing merchant names
+[2026-12-11T14:34:20.198+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:34:20.197+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:34:20.198+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:34:20,198 | ERROR | Database connection failed
+[2026-12-11T14:34:20.199+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:34:20.198+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:34:20.199+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:34:20,199 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:34:20.200+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:34:20.199+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:34:20.201+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:34:20.211+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.567 seconds
+[2026-12-11T14:34:50.705+0000] {processor.py:186} INFO - Started process (PID=581) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:34:50.707+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:34:50.711+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:34:50.711+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:34:51.266+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:34:51,265 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:34:51.267+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:34:51.265+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:34:51.267+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:34:51,267 | WARNING | Some records have missing merchant names
+[2026-12-11T14:34:51.268+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:34:51.267+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:34:51.269+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:34:51,268 | ERROR | Database connection failed
+[2026-12-11T14:34:51.269+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:34:51.268+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:34:51.270+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:34:51,270 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:34:51.271+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:34:51.270+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:34:51.271+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:34:51.282+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.585 seconds
+[2026-12-11T14:35:21.455+0000] {processor.py:186} INFO - Started process (PID=593) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:35:21.457+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:35:21.462+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:35:21.462+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:35:22.153+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:35:22,153 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:35:22.154+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:35:22.153+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:35:22.155+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:35:22,155 | WARNING | Some records have missing merchant names
+[2026-12-11T14:35:22.155+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:35:22.155+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:35:22.156+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:35:22,156 | ERROR | Database connection failed
+[2026-12-11T14:35:22.157+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:35:22.156+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:35:22.158+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:35:22,158 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:35:22.159+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:35:22.158+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:35:22.160+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:35:22.173+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.729 seconds
+[2026-12-11T14:35:52.528+0000] {processor.py:186} INFO - Started process (PID=605) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:35:52.533+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:35:52.543+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:35:52.542+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:35:53.192+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:35:53,192 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:35:53.193+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:35:53.192+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:35:53.194+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:35:53,194 | WARNING | Some records have missing merchant names
+[2026-12-11T14:35:53.195+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:35:53.194+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:35:53.195+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:35:53,195 | ERROR | Database connection failed
+[2026-12-11T14:35:53.196+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:35:53.195+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:35:53.197+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:35:53,197 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:35:53.198+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:35:53.197+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:35:53.198+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:35:53.212+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.713 seconds
+[2026-12-11T14:36:23.631+0000] {processor.py:186} INFO - Started process (PID=617) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:36:23.633+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:36:23.639+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:36:23.639+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:36:24.267+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:36:24,267 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:36:24.268+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:36:24.267+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:36:24.269+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:36:24,269 | WARNING | Some records have missing merchant names
+[2026-12-11T14:36:24.270+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:36:24.269+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:36:24.271+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:36:24,271 | ERROR | Database connection failed
+[2026-12-11T14:36:24.272+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:36:24.271+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:36:24.274+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:36:24,273 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:36:24.274+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:36:24.273+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:36:24.275+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:36:24.288+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.667 seconds
+[2026-12-11T14:36:54.369+0000] {processor.py:186} INFO - Started process (PID=629) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:36:54.371+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:36:54.375+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:36:54.375+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:36:55.007+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:36:55,006 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:36:55.008+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:36:55.006+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:36:55.009+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:36:55,009 | WARNING | Some records have missing merchant names
+[2026-12-11T14:36:55.010+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:36:55.009+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:36:55.010+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:36:55,010 | ERROR | Database connection failed
+[2026-12-11T14:36:55.012+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:36:55.010+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:36:55.012+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:36:55,012 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:36:55.013+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:36:55.012+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:36:55.014+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:36:55.027+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.667 seconds
+[2026-12-11T14:37:25.651+0000] {processor.py:186} INFO - Started process (PID=641) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:37:25.655+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:37:25.663+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:37:25.663+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:37:26.263+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:37:26,263 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:37:26.264+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:37:26.263+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:37:26.265+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:37:26,265 | WARNING | Some records have missing merchant names
+[2026-12-11T14:37:26.266+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:37:26.265+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:37:26.267+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:37:26,267 | ERROR | Database connection failed
+[2026-12-11T14:37:26.268+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:37:26.267+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:37:26.269+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:37:26,269 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:37:26.270+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:37:26.269+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:37:26.271+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:37:26.284+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.651 seconds
+[2026-12-11T14:37:56.915+0000] {processor.py:186} INFO - Started process (PID=653) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:37:56.918+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:37:56.924+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:37:56.923+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:37:57.540+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:37:57,540 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:37:57.542+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:37:57.540+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:37:57.543+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:37:57,543 | WARNING | Some records have missing merchant names
+[2026-12-11T14:37:57.544+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:37:57.543+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:37:57.544+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:37:57,544 | ERROR | Database connection failed
+[2026-12-11T14:37:57.545+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:37:57.544+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:37:57.546+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:37:57,546 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:37:57.547+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:37:57.546+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:37:57.548+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:37:57.562+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.665 seconds
+[2026-12-11T14:38:27.818+0000] {processor.py:186} INFO - Started process (PID=665) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:38:27.820+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:38:27.828+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:38:27.827+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:38:28.464+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:38:28,464 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:38:28.466+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:38:28.464+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:38:28.467+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:38:28,467 | WARNING | Some records have missing merchant names
+[2026-12-11T14:38:28.468+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:38:28.467+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:38:28.469+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:38:28,469 | ERROR | Database connection failed
+[2026-12-11T14:38:28.470+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:38:28.469+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:38:28.471+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:38:28,471 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:38:28.472+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:38:28.471+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:38:28.473+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:38:28.487+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.681 seconds
+[2026-12-11T14:38:58.844+0000] {processor.py:186} INFO - Started process (PID=677) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:38:58.848+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:38:58.857+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:38:58.856+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:38:59.540+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:38:59,540 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:38:59.541+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:38:59.540+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:38:59.542+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:38:59,542 | WARNING | Some records have missing merchant names
+[2026-12-11T14:38:59.542+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:38:59.542+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:38:59.543+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:38:59,543 | ERROR | Database connection failed
+[2026-12-11T14:38:59.544+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:38:59.543+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:38:59.545+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:38:59,545 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:38:59.546+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:38:59.545+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:38:59.547+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:38:59.559+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.732 seconds
+[2026-12-11T14:39:29.980+0000] {processor.py:186} INFO - Started process (PID=693) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:39:29.982+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:39:29.986+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:39:29.986+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:39:30.983+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:39:30,983 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:39:30.984+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:39:30.983+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:39:30.984+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:39:30,984 | WARNING | Some records have missing merchant names
+[2026-12-11T14:39:30.985+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:39:30.984+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:39:30.986+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:39:30,986 | ERROR | Database connection failed
+[2026-12-11T14:39:30.987+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:39:30.986+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:39:30.987+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:39:30,987 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:39:30.988+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:39:30.987+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:39:30.989+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:39:31.002+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 1.029 seconds
+[2026-12-11T14:40:01.675+0000] {processor.py:186} INFO - Started process (PID=705) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:40:01.678+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:40:01.684+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:40:01.683+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:40:02.419+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:40:02,419 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:40:02.421+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:40:02.419+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:40:02.422+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:40:02,422 | WARNING | Some records have missing merchant names
+[2026-12-11T14:40:02.423+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:40:02.422+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:40:02.424+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:40:02,424 | ERROR | Database connection failed
+[2026-12-11T14:40:02.424+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:40:02.424+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:40:02.425+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:40:02,425 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:40:02.426+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:40:02.425+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:40:02.427+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:40:02.441+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.775 seconds
+[2026-12-11T14:40:32.558+0000] {processor.py:186} INFO - Started process (PID=717) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:40:32.560+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:40:32.566+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:40:32.565+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:40:33.231+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:40:33,230 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:40:33.232+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:40:33.230+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:40:33.233+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:40:33,232 | WARNING | Some records have missing merchant names
+[2026-12-11T14:40:33.233+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:40:33.232+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:40:33.234+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:40:33,234 | ERROR | Database connection failed
+[2026-12-11T14:40:33.235+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:40:33.234+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:40:33.236+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:40:33,236 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:40:33.237+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:40:33.236+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:40:33.237+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:40:33.250+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.703 seconds
+[2026-12-11T14:41:03.775+0000] {processor.py:186} INFO - Started process (PID=729) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:41:03.777+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:41:03.782+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:41:03.781+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:41:04.463+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:41:04,463 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:41:04.464+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:41:04.463+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:41:04.465+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:41:04,465 | WARNING | Some records have missing merchant names
+[2026-12-11T14:41:04.466+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:41:04.465+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:41:04.467+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:41:04,467 | ERROR | Database connection failed
+[2026-12-11T14:41:04.467+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:41:04.467+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:41:04.468+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:41:04,468 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:41:04.469+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:41:04.468+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:41:04.470+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:41:04.484+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.717 seconds
+[2026-12-11T14:41:35.111+0000] {processor.py:186} INFO - Started process (PID=741) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:41:35.114+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:41:35.124+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:41:35.122+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:41:35.865+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:41:35,864 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:41:35.867+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:41:35.864+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:41:35.868+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:41:35,868 | WARNING | Some records have missing merchant names
+[2026-12-11T14:41:35.870+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:41:35.868+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:41:35.871+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:41:35,871 | ERROR | Database connection failed
+[2026-12-11T14:41:35.873+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:41:35.871+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:41:35.875+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:41:35,874 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:41:35.876+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:41:35.874+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:41:35.878+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:41:35.901+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.804 seconds
+[2026-12-11T14:42:06.165+0000] {processor.py:186} INFO - Started process (PID=753) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:42:06.169+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:42:06.176+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:42:06.175+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:42:06.853+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:42:06,852 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:42:06.854+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:42:06.852+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:42:06.855+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:42:06,855 | WARNING | Some records have missing merchant names
+[2026-12-11T14:42:06.857+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:42:06.855+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:42:06.859+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:42:06,858 | ERROR | Database connection failed
+[2026-12-11T14:42:06.861+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:42:06.858+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:42:06.862+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:42:06,862 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:42:06.863+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:42:06.862+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:42:06.865+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:42:06.883+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.733 seconds
+[2026-12-11T14:42:37.476+0000] {processor.py:186} INFO - Started process (PID=769) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:42:37.478+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:42:37.482+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:42:37.481+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:42:38.112+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:42:38,112 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:42:38.113+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:42:38.112+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:42:38.114+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:42:38,114 | WARNING | Some records have missing merchant names
+[2026-12-11T14:42:38.115+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:42:38.114+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:42:38.116+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:42:38,116 | ERROR | Database connection failed
+[2026-12-11T14:42:38.117+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:42:38.116+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:42:38.117+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:42:38,117 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:42:38.118+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:42:38.117+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:42:38.119+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:42:38.131+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.662 seconds
+[2026-12-11T14:43:08.442+0000] {processor.py:186} INFO - Started process (PID=781) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:43:08.444+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:43:08.448+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:43:08.447+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:43:09.062+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:43:09,061 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:43:09.064+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:43:09.061+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:43:09.066+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:43:09,066 | WARNING | Some records have missing merchant names
+[2026-12-11T14:43:09.068+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:43:09.066+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:43:09.069+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:43:09,069 | ERROR | Database connection failed
+[2026-12-11T14:43:09.071+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:43:09.069+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:43:09.073+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:43:09,073 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:43:09.074+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:43:09.073+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:43:09.075+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:43:09.100+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.669 seconds
+[2026-12-11T14:43:39.463+0000] {processor.py:186} INFO - Started process (PID=793) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:43:39.467+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:43:39.475+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:43:39.474+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:43:40.090+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:43:40,089 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:43:40.091+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:43:40.089+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:43:40.092+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:43:40,092 | WARNING | Some records have missing merchant names
+[2026-12-11T14:43:40.093+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:43:40.092+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:43:40.095+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:43:40,095 | ERROR | Database connection failed
+[2026-12-11T14:43:40.096+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:43:40.095+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:43:40.097+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:43:40,097 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:43:40.097+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:43:40.097+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:43:40.099+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:43:40.111+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.662 seconds
+[2026-12-11T14:44:10.335+0000] {processor.py:186} INFO - Started process (PID=805) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:44:10.343+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:44:10.355+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:44:10.353+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:44:11.173+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:44:11,173 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:44:11.176+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:44:11.173+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:44:11.178+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:44:11,178 | WARNING | Some records have missing merchant names
+[2026-12-11T14:44:11.180+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:44:11.178+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:44:11.182+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:44:11,181 | ERROR | Database connection failed
+[2026-12-11T14:44:11.183+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:44:11.181+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:44:11.185+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:44:11,184 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:44:11.186+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:44:11.184+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:44:11.187+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:44:11.206+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.895 seconds
+[2026-12-11T14:44:41.507+0000] {processor.py:186} INFO - Started process (PID=817) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:44:41.513+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:44:41.525+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:44:41.522+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:44:42.426+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:44:42,425 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:44:42.428+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:44:42.425+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:44:42.430+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:44:42,430 | WARNING | Some records have missing merchant names
+[2026-12-11T14:44:42.432+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:44:42.430+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:44:42.434+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:44:42,434 | ERROR | Database connection failed
+[2026-12-11T14:44:42.437+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:44:42.434+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:44:42.439+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:44:42,439 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:44:42.442+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:44:42.439+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:44:42.444+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:44:42.466+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.982 seconds
+[2026-12-11T14:45:13.197+0000] {processor.py:186} INFO - Started process (PID=829) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:45:13.200+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:45:13.208+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:45:13.207+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:45:13.895+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:45:13,895 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:45:13.896+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:45:13.895+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:45:13.897+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:45:13,897 | WARNING | Some records have missing merchant names
+[2026-12-11T14:45:13.898+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:45:13.897+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:45:13.898+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:45:13,898 | ERROR | Database connection failed
+[2026-12-11T14:45:13.899+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:45:13.898+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:45:13.900+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:45:13,900 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:45:13.902+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:45:13.900+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:45:13.903+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:45:13.916+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.733 seconds
+[2026-12-11T14:45:44.610+0000] {processor.py:186} INFO - Started process (PID=841) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:45:44.612+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:45:44.616+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:45:44.616+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:45:45.255+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:45:45,254 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:45:45.257+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:45:45.254+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:45:45.258+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:45:45,258 | WARNING | Some records have missing merchant names
+[2026-12-11T14:45:45.259+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:45:45.258+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:45:45.260+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:45:45,260 | ERROR | Database connection failed
+[2026-12-11T14:45:45.261+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:45:45.260+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:45:45.262+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:45:45,262 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:45:45.263+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:45:45.262+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:45:45.264+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:45:45.280+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.676 seconds
+[2026-12-11T14:46:15.551+0000] {processor.py:186} INFO - Started process (PID=853) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:46:15.554+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:46:15.558+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:46:15.557+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:46:16.238+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:46:16,237 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:46:16.240+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:46:16.237+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:46:16.242+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:46:16,241 | WARNING | Some records have missing merchant names
+[2026-12-11T14:46:16.243+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:46:16.241+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:46:16.244+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:46:16,244 | ERROR | Database connection failed
+[2026-12-11T14:46:16.245+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:46:16.244+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:46:16.246+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:46:16,246 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:46:16.247+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:46:16.246+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:46:16.248+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:46:16.262+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.720 seconds
+[2026-12-11T14:46:46.833+0000] {processor.py:186} INFO - Started process (PID=865) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:46:46.835+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:46:46.839+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:46:46.839+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:46:47.423+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:46:47,423 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:46:47.424+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:46:47.423+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:46:47.425+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:46:47,425 | WARNING | Some records have missing merchant names
+[2026-12-11T14:46:47.426+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:46:47.425+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:46:47.427+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:46:47,427 | ERROR | Database connection failed
+[2026-12-11T14:46:47.428+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:46:47.427+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:46:47.430+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:46:47,429 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:46:47.431+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:46:47.429+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:46:47.432+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:46:47.448+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.624 seconds
+[2026-12-11T14:47:17.915+0000] {processor.py:186} INFO - Started process (PID=877) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:47:17.920+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:47:17.933+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:47:17.931+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:47:18.724+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:47:18,723 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:47:18.725+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:47:18.723+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:47:18.726+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:47:18,726 | WARNING | Some records have missing merchant names
+[2026-12-11T14:47:18.727+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:47:18.726+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:47:18.729+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:47:18,729 | ERROR | Database connection failed
+[2026-12-11T14:47:18.730+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:47:18.729+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:47:18.731+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:47:18,731 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:47:18.732+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:47:18.731+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:47:18.732+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:47:18.747+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.859 seconds
+[2026-12-11T14:47:49.142+0000] {processor.py:186} INFO - Started process (PID=893) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:47:49.144+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:47:49.148+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:47:49.148+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:47:49.825+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:47:49,825 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:47:49.826+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:47:49.825+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:47:49.827+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:47:49,827 | WARNING | Some records have missing merchant names
+[2026-12-11T14:47:49.828+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:47:49.827+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:47:49.829+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:47:49,828 | ERROR | Database connection failed
+[2026-12-11T14:47:49.829+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:47:49.828+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:47:49.830+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:47:49,830 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:47:49.831+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:47:49.830+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:47:49.832+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:47:49.844+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.709 seconds
+[2026-12-11T14:48:20.240+0000] {processor.py:186} INFO - Started process (PID=905) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:48:20.242+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:48:20.247+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:48:20.247+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:48:20.851+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:48:20,850 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:48:20.852+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:48:20.850+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:48:20.853+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:48:20,853 | WARNING | Some records have missing merchant names
+[2026-12-11T14:48:20.854+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:48:20.853+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:48:20.854+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:48:20,854 | ERROR | Database connection failed
+[2026-12-11T14:48:20.855+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:48:20.854+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:48:20.856+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:48:20,856 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:48:20.857+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:48:20.856+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:48:20.858+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:48:20.871+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.642 seconds
+[2026-12-11T14:48:51.582+0000] {processor.py:186} INFO - Started process (PID=917) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:48:51.585+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:48:51.590+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:48:51.589+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:48:52.244+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:48:52,243 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:48:52.245+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:48:52.243+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:48:52.247+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:48:52,247 | WARNING | Some records have missing merchant names
+[2026-12-11T14:48:52.248+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:48:52.247+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:48:52.250+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:48:52,250 | ERROR | Database connection failed
+[2026-12-11T14:48:52.251+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:48:52.250+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:48:52.252+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:48:52,252 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:48:52.254+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:48:52.252+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:48:52.255+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:48:52.274+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.705 seconds
+[2026-12-11T14:49:23.055+0000] {processor.py:186} INFO - Started process (PID=929) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:49:23.059+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:49:23.065+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:49:23.065+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:49:23.681+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:49:23,681 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:49:23.682+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:49:23.681+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:49:23.683+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:49:23,683 | WARNING | Some records have missing merchant names
+[2026-12-11T14:49:23.684+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:49:23.683+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:49:23.685+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:49:23,685 | ERROR | Database connection failed
+[2026-12-11T14:49:23.687+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:49:23.685+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:49:23.688+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:49:23,688 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:49:23.690+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:49:23.688+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:49:23.691+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:49:23.705+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.663 seconds
+[2026-12-11T14:49:52.275+0000] {processor.py:186} INFO - Started process (PID=941) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:49:52.283+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:49:52.296+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:49:52.295+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:49:53.604+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:49:53,604 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:49:53.606+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:49:53.604+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:49:53.608+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:49:53,608 | WARNING | Some records have missing merchant names
+[2026-12-11T14:49:53.611+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:49:53.608+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:49:53.613+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:49:53,613 | ERROR | Database connection failed
+[2026-12-11T14:49:53.615+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:49:53.613+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:49:53.616+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:49:53,616 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:49:53.617+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:49:53.616+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:49:53.619+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:49:53.656+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 1.418 seconds
+[2026-12-11T14:50:24.010+0000] {processor.py:186} INFO - Started process (PID=957) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:50:24.012+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:50:24.015+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:50:24.015+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:50:24.776+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:50:24,776 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:50:24.777+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:50:24.776+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:50:24.778+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:50:24,778 | WARNING | Some records have missing merchant names
+[2026-12-11T14:50:24.779+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:50:24.778+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:50:24.780+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:50:24,780 | ERROR | Database connection failed
+[2026-12-11T14:50:24.781+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:50:24.780+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:50:24.782+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:50:24,782 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:50:24.783+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:50:24.782+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:50:24.784+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:50:24.800+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.798 seconds
+[2026-12-11T14:50:55.200+0000] {processor.py:186} INFO - Started process (PID=969) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:50:55.202+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:50:55.208+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:50:55.207+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:50:56.198+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:50:56,198 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:50:56.199+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:50:56.198+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:50:56.200+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:50:56,200 | WARNING | Some records have missing merchant names
+[2026-12-11T14:50:56.201+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:50:56.200+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:50:56.202+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:50:56,202 | ERROR | Database connection failed
+[2026-12-11T14:50:56.203+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:50:56.202+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:50:56.204+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:50:56,204 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:50:56.205+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:50:56.204+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:50:56.206+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:50:56.224+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 1.036 seconds
+[2026-12-11T14:51:26.795+0000] {processor.py:186} INFO - Started process (PID=981) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:51:26.798+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:51:26.803+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:51:26.802+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:51:27.765+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:51:27,765 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:51:27.766+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:51:27.765+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:51:27.767+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:51:27,767 | WARNING | Some records have missing merchant names
+[2026-12-11T14:51:27.768+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:51:27.767+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:51:27.769+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:51:27,769 | ERROR | Database connection failed
+[2026-12-11T14:51:27.770+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:51:27.769+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:51:27.771+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:51:27,771 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:51:27.772+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:51:27.771+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:51:27.773+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:51:27.786+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 1.006 seconds
+[2026-12-11T14:52:45.500+0000] {processor.py:186} INFO - Started process (PID=171) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:52:45.504+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:52:45.515+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:52:45.514+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:52:47.753+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:52:47,753 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:52:47.755+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:52:47.753+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:52:47.756+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:52:47,756 | WARNING | Some records have missing merchant names
+[2026-12-11T14:52:47.757+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:52:47.756+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:52:47.758+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:52:47,758 | ERROR | Database connection failed
+[2026-12-11T14:52:47.759+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:52:47.758+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:52:47.760+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:52:47,760 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:52:47.761+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:52:47.760+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:52:47.762+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:52:47.780+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 2.306 seconds
+[2026-12-11T14:53:18.385+0000] {processor.py:186} INFO - Started process (PID=183) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:53:18.390+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:53:18.405+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:53:18.403+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:53:19.571+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:53:19,571 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:53:19.573+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:53:19.571+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:53:19.574+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:53:19,573 | WARNING | Some records have missing merchant names
+[2026-12-11T14:53:19.574+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:53:19.573+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:53:19.575+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:53:19,575 | ERROR | Database connection failed
+[2026-12-11T14:53:19.576+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:53:19.575+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:53:19.577+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:53:19,577 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:53:19.578+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:53:19.577+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:53:19.579+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:53:19.602+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 1.257 seconds
+[2026-12-11T14:53:50.216+0000] {processor.py:186} INFO - Started process (PID=195) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:53:50.218+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:53:50.223+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:53:50.223+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:53:50.856+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:53:50,856 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:53:50.857+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:53:50.856+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:53:50.858+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:53:50,858 | WARNING | Some records have missing merchant names
+[2026-12-11T14:53:50.859+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:53:50.858+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:53:50.859+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:53:50,859 | ERROR | Database connection failed
+[2026-12-11T14:53:50.860+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:53:50.859+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:53:50.861+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:53:50,861 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:53:50.862+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:53:50.861+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:53:50.863+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:53:50.877+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.675 seconds
+[2026-12-11T14:54:21.669+0000] {processor.py:186} INFO - Started process (PID=207) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:54:21.675+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:54:21.689+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:54:21.688+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:54:22.578+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:54:22,578 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:54:22.579+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:54:22.578+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:54:22.580+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:54:22,580 | WARNING | Some records have missing merchant names
+[2026-12-11T14:54:22.581+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:54:22.580+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:54:22.582+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:54:22,582 | ERROR | Database connection failed
+[2026-12-11T14:54:22.582+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:54:22.582+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:54:22.583+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:54:22,583 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:54:22.584+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:54:22.583+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:54:22.585+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:54:22.601+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.963 seconds
+[2026-12-11T14:54:53.258+0000] {processor.py:186} INFO - Started process (PID=219) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:54:53.260+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:54:53.264+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:54:53.264+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:54:53.886+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:54:53,886 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:54:53.887+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:54:53.886+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:54:53.888+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:54:53,888 | WARNING | Some records have missing merchant names
+[2026-12-11T14:54:53.889+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:54:53.888+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:54:53.890+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:54:53,890 | ERROR | Database connection failed
+[2026-12-11T14:54:53.891+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:54:53.890+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:54:53.891+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:54:53,891 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:54:53.892+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:54:53.891+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:54:53.893+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:54:53.907+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.657 seconds
+[2026-12-11T14:55:24.712+0000] {processor.py:186} INFO - Started process (PID=231) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:55:24.717+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:55:24.727+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:55:24.726+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:55:25.473+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:55:25,472 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:55:25.474+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:55:25.472+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:55:25.475+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:55:25,475 | WARNING | Some records have missing merchant names
+[2026-12-11T14:55:25.476+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:55:25.475+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:55:25.476+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:55:25,476 | ERROR | Database connection failed
+[2026-12-11T14:55:25.478+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:55:25.476+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:55:25.479+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:55:25,478 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:55:25.480+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:55:25.478+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:55:25.481+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:55:25.496+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.812 seconds
+[2026-12-11T14:55:56.092+0000] {processor.py:186} INFO - Started process (PID=247) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:55:56.093+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:55:56.098+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:55:56.097+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:55:56.713+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:55:56,713 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:55:56.714+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:55:56.713+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:55:56.715+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:55:56,715 | WARNING | Some records have missing merchant names
+[2026-12-11T14:55:56.716+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:55:56.715+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:55:56.717+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:55:56,717 | ERROR | Database connection failed
+[2026-12-11T14:55:56.718+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:55:56.717+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:55:56.719+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:55:56,719 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:55:56.720+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:55:56.719+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:55:56.721+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:55:56.736+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.655 seconds
+[2026-12-11T14:56:27.450+0000] {processor.py:186} INFO - Started process (PID=259) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:56:27.452+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:56:27.456+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:56:27.456+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:56:28.047+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:56:28,047 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:56:28.048+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:56:28.047+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:56:28.049+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:56:28,049 | WARNING | Some records have missing merchant names
+[2026-12-11T14:56:28.050+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:56:28.049+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:56:28.051+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:56:28,050 | ERROR | Database connection failed
+[2026-12-11T14:56:28.051+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:56:28.050+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:56:28.052+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:56:28,052 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:56:28.053+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:56:28.052+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:56:28.054+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:56:28.068+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.630 seconds
+[2026-12-11T14:56:58.804+0000] {processor.py:186} INFO - Started process (PID=271) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:56:58.807+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:56:58.811+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:56:58.811+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:56:59.394+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:56:59,394 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:56:59.395+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:56:59.394+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:56:59.396+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:56:59,396 | WARNING | Some records have missing merchant names
+[2026-12-11T14:56:59.397+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:56:59.396+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:56:59.398+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:56:59,398 | ERROR | Database connection failed
+[2026-12-11T14:56:59.399+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:56:59.398+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:56:59.400+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:56:59,400 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:56:59.401+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:56:59.400+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:56:59.401+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:56:59.416+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.623 seconds
+[2026-12-11T14:57:30.016+0000] {processor.py:186} INFO - Started process (PID=283) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:57:30.018+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:57:30.021+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:57:30.021+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:57:30.648+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:57:30,648 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:57:30.650+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:57:30.648+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:57:30.651+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:57:30,651 | WARNING | Some records have missing merchant names
+[2026-12-11T14:57:30.652+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:57:30.651+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:57:30.653+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:57:30,653 | ERROR | Database connection failed
+[2026-12-11T14:57:30.654+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:57:30.653+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:57:30.655+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:57:30,655 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:57:30.656+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:57:30.655+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:57:30.657+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:57:30.673+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.663 seconds
+[2026-12-11T14:58:01.495+0000] {processor.py:186} INFO - Started process (PID=295) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:58:01.498+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:58:01.505+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:58:01.504+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:58:02.249+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:58:02,249 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:58:02.250+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:58:02.249+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:58:02.251+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:58:02,251 | WARNING | Some records have missing merchant names
+[2026-12-11T14:58:02.252+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:58:02.251+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:58:02.253+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:58:02,253 | ERROR | Database connection failed
+[2026-12-11T14:58:02.254+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:58:02.253+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:58:02.255+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:58:02,254 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:58:02.255+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:58:02.254+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:58:02.256+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:58:02.272+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.792 seconds
+[2026-12-11T14:58:32.767+0000] {processor.py:186} INFO - Started process (PID=307) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:58:32.768+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:58:32.773+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:58:32.772+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:58:33.386+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:58:33,385 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:58:33.387+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:58:33.385+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:58:33.388+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:58:33,387 | WARNING | Some records have missing merchant names
+[2026-12-11T14:58:33.389+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:58:33.387+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:58:33.389+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:58:33,389 | ERROR | Database connection failed
+[2026-12-11T14:58:33.390+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:58:33.389+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:58:33.391+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:58:33,391 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:58:33.392+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:58:33.391+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:58:33.392+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:58:33.407+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.650 seconds
+[2026-12-11T14:59:04.047+0000] {processor.py:186} INFO - Started process (PID=319) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:59:04.052+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:59:04.061+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:59:04.060+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:59:04.862+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:59:04,862 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:59:04.863+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:59:04.862+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:59:04.864+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:59:04,864 | WARNING | Some records have missing merchant names
+[2026-12-11T14:59:04.866+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:59:04.864+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:59:04.867+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:59:04,866 | ERROR | Database connection failed
+[2026-12-11T14:59:04.867+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:59:04.866+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:59:04.868+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:59:04,868 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:59:04.869+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:59:04.868+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:59:04.870+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:59:04.887+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.865 seconds
+[2026-12-11T14:59:35.549+0000] {processor.py:186} INFO - Started process (PID=331) to work on /opt/airflow/dags/etl.py
+[2026-12-11T14:59:35.551+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T14:59:35.556+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:59:35.555+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T14:59:36.186+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:59:36,185 | INFO | Starting bank ETL pipeline
+[2026-12-11T14:59:36.187+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:59:36.185+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T14:59:36.188+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:59:36,188 | WARNING | Some records have missing merchant names
+[2026-12-11T14:59:36.189+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:59:36.188+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T14:59:36.190+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:59:36,190 | ERROR | Database connection failed
+[2026-12-11T14:59:36.191+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:59:36.190+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T14:59:36.192+0000] {logging_mixin.py:190} INFO - 2026-12-11 14:59:36,192 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T14:59:36.193+0000] {logging_mixin.py:190} INFO - [2026-12-11T14:59:36.192+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T14:59:36.193+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T14:59:36.210+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.673 seconds
+[2026-12-11T15:00:06.879+0000] {processor.py:186} INFO - Started process (PID=343) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:00:06.881+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:00:06.885+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:00:06.885+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:00:07.525+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:00:07,525 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:00:07.526+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:00:07.525+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:00:07.527+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:00:07,527 | WARNING | Some records have missing merchant names
+[2026-12-11T15:00:07.529+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:00:07.527+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:00:07.530+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:00:07,530 | ERROR | Database connection failed
+[2026-12-11T15:00:07.531+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:00:07.530+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:00:07.533+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:00:07,532 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:00:07.534+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:00:07.532+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:00:07.535+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:00:07.554+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.687 seconds
+[2026-12-11T15:00:38.016+0000] {processor.py:186} INFO - Started process (PID=359) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:00:38.020+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:00:38.027+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:00:38.026+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:00:38.711+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:00:38,710 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:00:38.712+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:00:38.710+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:00:38.713+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:00:38,713 | WARNING | Some records have missing merchant names
+[2026-12-11T15:00:38.714+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:00:38.713+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:00:38.715+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:00:38,715 | ERROR | Database connection failed
+[2026-12-11T15:00:38.716+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:00:38.715+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:00:38.717+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:00:38,717 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:00:38.718+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:00:38.717+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:00:38.719+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:00:38.739+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.735 seconds
+[2026-12-11T15:01:09.369+0000] {processor.py:186} INFO - Started process (PID=371) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:01:09.373+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:01:09.380+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:01:09.380+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:01:10.123+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:01:10,123 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:01:10.124+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:01:10.123+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:01:10.125+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:01:10,125 | WARNING | Some records have missing merchant names
+[2026-12-11T15:01:10.127+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:01:10.125+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:01:10.128+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:01:10,128 | ERROR | Database connection failed
+[2026-12-11T15:01:10.129+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:01:10.128+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:01:10.130+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:01:10,130 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:01:10.131+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:01:10.130+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:01:10.132+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:01:10.153+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.795 seconds
+[2026-12-11T15:01:40.621+0000] {processor.py:186} INFO - Started process (PID=383) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:01:40.623+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:01:40.629+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:01:40.628+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:01:41.320+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:01:41,320 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:01:41.321+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:01:41.320+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:01:41.322+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:01:41,322 | WARNING | Some records have missing merchant names
+[2026-12-11T15:01:41.323+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:01:41.322+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:01:41.324+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:01:41,324 | ERROR | Database connection failed
+[2026-12-11T15:01:41.325+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:01:41.324+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:01:41.326+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:01:41,326 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:01:41.327+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:01:41.326+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:01:41.328+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:01:41.344+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.731 seconds
+[2026-12-11T15:02:12.152+0000] {processor.py:186} INFO - Started process (PID=395) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:02:12.159+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:02:12.174+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:02:12.172+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:02:12.948+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:02:12,948 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:02:12.950+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:02:12.948+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:02:12.951+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:02:12,951 | WARNING | Some records have missing merchant names
+[2026-12-11T15:02:12.952+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:02:12.951+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:02:12.953+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:02:12,953 | ERROR | Database connection failed
+[2026-12-11T15:02:12.954+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:02:12.953+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:02:12.955+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:02:12,955 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:02:12.956+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:02:12.955+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:02:12.957+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:02:12.977+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.879 seconds
+[2026-12-11T15:02:43.670+0000] {processor.py:186} INFO - Started process (PID=407) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:02:43.673+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:02:43.678+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:02:43.678+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:02:44.343+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:02:44,342 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:02:44.344+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:02:44.342+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:02:44.345+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:02:44,345 | WARNING | Some records have missing merchant names
+[2026-12-11T15:02:44.346+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:02:44.345+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:02:44.347+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:02:44,347 | ERROR | Database connection failed
+[2026-12-11T15:02:44.348+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:02:44.347+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:02:44.349+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:02:44,349 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:02:44.350+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:02:44.349+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:02:44.351+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:02:44.367+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.710 seconds
+[2026-12-11T15:03:15.391+0000] {processor.py:186} INFO - Started process (PID=419) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:03:15.395+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:03:15.401+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:03:15.401+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:03:16.012+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:03:16,012 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:03:16.014+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:03:16.012+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:03:16.014+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:03:16,014 | WARNING | Some records have missing merchant names
+[2026-12-11T15:03:16.015+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:03:16.014+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:03:16.016+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:03:16,016 | ERROR | Database connection failed
+[2026-12-11T15:03:16.017+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:03:16.016+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:03:16.018+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:03:16,018 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:03:16.019+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:03:16.018+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:03:16.020+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:03:16.035+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.668 seconds
+[2026-12-11T15:03:46.690+0000] {processor.py:186} INFO - Started process (PID=431) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:03:46.692+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:03:46.696+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:03:46.695+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:03:47.312+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:03:47,312 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:03:47.313+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:03:47.312+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:03:47.314+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:03:47,314 | WARNING | Some records have missing merchant names
+[2026-12-11T15:03:47.315+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:03:47.314+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:03:47.316+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:03:47,316 | ERROR | Database connection failed
+[2026-12-11T15:03:47.316+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:03:47.316+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:03:47.317+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:03:47,317 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:03:47.318+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:03:47.317+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:03:47.319+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:03:47.333+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.652 seconds
+[2026-12-11T15:04:18.050+0000] {processor.py:186} INFO - Started process (PID=443) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:04:18.053+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:04:18.062+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:04:18.062+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:04:18.817+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:04:18,817 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:04:18.818+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:04:18.817+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:04:18.819+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:04:18,819 | WARNING | Some records have missing merchant names
+[2026-12-11T15:04:18.820+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:04:18.819+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:04:18.821+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:04:18,821 | ERROR | Database connection failed
+[2026-12-11T15:04:18.822+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:04:18.821+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:04:18.823+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:04:18,823 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:04:18.824+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:04:18.823+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:04:18.825+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:04:18.843+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.818 seconds
+[2026-12-11T15:04:49.538+0000] {processor.py:186} INFO - Started process (PID=455) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:04:49.540+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:04:49.547+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:04:49.546+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:04:50.298+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:04:50,298 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:04:50.300+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:04:50.298+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:04:50.301+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:04:50,301 | WARNING | Some records have missing merchant names
+[2026-12-11T15:04:50.304+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:04:50.301+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:04:50.306+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:04:50,306 | ERROR | Database connection failed
+[2026-12-11T15:04:50.309+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:04:50.306+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:04:50.312+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:04:50,311 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:04:50.314+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:04:50.311+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:04:50.316+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:04:50.347+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.826 seconds
+[2026-12-11T15:05:21.074+0000] {processor.py:186} INFO - Started process (PID=467) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:05:21.076+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:05:21.083+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:05:21.082+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:05:21.990+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:05:21,990 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:05:21.991+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:05:21.990+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:05:21.992+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:05:21,992 | WARNING | Some records have missing merchant names
+[2026-12-11T15:05:21.993+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:05:21.992+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:05:21.994+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:05:21,994 | ERROR | Database connection failed
+[2026-12-11T15:05:21.995+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:05:21.994+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:05:21.995+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:05:21,995 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:05:21.996+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:05:21.995+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:05:21.997+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:05:22.016+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.955 seconds
+[2026-12-11T15:05:52.651+0000] {processor.py:186} INFO - Started process (PID=483) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:05:52.653+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:05:52.657+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:05:52.657+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:05:53.281+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:05:53,281 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:05:53.282+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:05:53.281+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:05:53.283+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:05:53,283 | WARNING | Some records have missing merchant names
+[2026-12-11T15:05:53.284+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:05:53.283+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:05:53.286+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:05:53,285 | ERROR | Database connection failed
+[2026-12-11T15:05:53.287+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:05:53.285+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:05:53.288+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:05:53,288 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:05:53.289+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:05:53.288+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:05:53.290+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:05:53.306+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.666 seconds
+[2026-12-11T15:06:24.056+0000] {processor.py:186} INFO - Started process (PID=495) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:06:24.059+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:06:24.064+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:06:24.064+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:06:24.677+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:06:24,677 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:06:24.678+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:06:24.677+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:06:24.679+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:06:24,679 | WARNING | Some records have missing merchant names
+[2026-12-11T15:06:24.680+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:06:24.679+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:06:24.681+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:06:24,680 | ERROR | Database connection failed
+[2026-12-11T15:06:24.681+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:06:24.680+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:06:24.682+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:06:24,682 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:06:24.683+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:06:24.682+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:06:24.684+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:06:24.699+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.654 seconds
+[2026-12-11T15:06:55.410+0000] {processor.py:186} INFO - Started process (PID=507) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:06:55.412+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:06:55.416+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:06:55.416+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:06:56.004+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:06:56,004 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:06:56.005+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:06:56.004+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:06:56.006+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:06:56,006 | WARNING | Some records have missing merchant names
+[2026-12-11T15:06:56.007+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:06:56.006+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:06:56.008+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:06:56,008 | ERROR | Database connection failed
+[2026-12-11T15:06:56.009+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:06:56.008+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:06:56.010+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:06:56,010 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:06:56.012+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:06:56.010+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:06:56.012+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:06:56.028+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.629 seconds
+[2026-12-11T15:07:26.662+0000] {processor.py:186} INFO - Started process (PID=519) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:07:26.664+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:07:26.668+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:07:26.668+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:07:27.239+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:07:27,239 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:07:27.240+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:07:27.239+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:07:27.241+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:07:27,240 | WARNING | Some records have missing merchant names
+[2026-12-11T15:07:27.241+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:07:27.240+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:07:27.242+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:07:27,242 | ERROR | Database connection failed
+[2026-12-11T15:07:27.243+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:07:27.242+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:07:27.244+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:07:27,244 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:07:27.245+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:07:27.244+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:07:27.246+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:07:27.260+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.606 seconds
+[2026-12-11T15:07:58.091+0000] {processor.py:186} INFO - Started process (PID=531) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:07:58.092+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:07:58.096+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:07:58.096+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:07:58.716+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:07:58,716 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:07:58.717+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:07:58.716+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:07:58.718+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:07:58,718 | WARNING | Some records have missing merchant names
+[2026-12-11T15:07:58.719+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:07:58.718+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:07:58.720+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:07:58,720 | ERROR | Database connection failed
+[2026-12-11T15:07:58.721+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:07:58.720+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:07:58.722+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:07:58,722 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:07:58.723+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:07:58.722+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:07:58.723+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:07:58.739+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.659 seconds
+[2026-12-11T15:08:29.356+0000] {processor.py:186} INFO - Started process (PID=543) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:08:29.357+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:08:29.362+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:08:29.361+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:08:29.973+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:08:29,973 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:08:29.975+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:08:29.973+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:08:29.976+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:08:29,975 | WARNING | Some records have missing merchant names
+[2026-12-11T15:08:29.977+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:08:29.975+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:08:29.978+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:08:29,978 | ERROR | Database connection failed
+[2026-12-11T15:08:29.979+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:08:29.978+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:08:29.980+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:08:29,980 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:08:29.981+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:08:29.980+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:08:29.981+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:08:29.995+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.648 seconds
+[2026-12-11T15:09:00.764+0000] {processor.py:186} INFO - Started process (PID=555) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:09:00.766+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:09:00.771+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:09:00.770+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:09:01.420+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:09:01,420 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:09:01.421+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:09:01.420+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:09:01.422+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:09:01,422 | WARNING | Some records have missing merchant names
+[2026-12-11T15:09:01.423+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:09:01.422+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:09:01.423+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:09:01,423 | ERROR | Database connection failed
+[2026-12-11T15:09:01.424+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:09:01.423+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:09:01.425+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:09:01,425 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:09:01.426+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:09:01.425+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:09:01.426+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:09:01.440+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.688 seconds
+[2026-12-11T15:09:32.130+0000] {processor.py:186} INFO - Started process (PID=567) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:09:32.132+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:09:32.136+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:09:32.136+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:09:32.818+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:09:32,818 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:09:32.819+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:09:32.818+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:09:32.820+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:09:32,820 | WARNING | Some records have missing merchant names
+[2026-12-11T15:09:32.821+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:09:32.820+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:09:32.822+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:09:32,822 | ERROR | Database connection failed
+[2026-12-11T15:09:32.823+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:09:32.822+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:09:32.824+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:09:32,824 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:09:32.825+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:09:32.824+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:09:32.825+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:09:32.840+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.719 seconds
+[2026-12-11T15:10:03.638+0000] {processor.py:186} INFO - Started process (PID=579) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:10:03.640+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:10:03.644+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:10:03.644+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:10:04.216+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:10:04,216 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:10:04.217+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:10:04.216+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:10:04.218+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:10:04,218 | WARNING | Some records have missing merchant names
+[2026-12-11T15:10:04.219+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:10:04.218+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:10:04.220+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:10:04,220 | ERROR | Database connection failed
+[2026-12-11T15:10:04.221+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:10:04.220+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:10:04.222+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:10:04,222 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:10:04.223+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:10:04.222+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:10:04.224+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:10:04.243+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.614 seconds
+[2026-12-11T15:10:35.034+0000] {processor.py:186} INFO - Started process (PID=591) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:10:35.036+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:10:35.039+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:10:35.039+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:10:35.712+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:10:35,712 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:10:35.713+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:10:35.712+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:10:35.714+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:10:35,714 | WARNING | Some records have missing merchant names
+[2026-12-11T15:10:35.715+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:10:35.714+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:10:35.716+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:10:35,716 | ERROR | Database connection failed
+[2026-12-11T15:10:35.718+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:10:35.716+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:10:35.719+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:10:35,719 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:10:35.720+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:10:35.719+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:10:35.721+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:10:35.736+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.712 seconds
+[2026-12-11T15:11:06.452+0000] {processor.py:186} INFO - Started process (PID=603) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:11:06.455+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:11:06.459+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:11:06.459+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:11:07.049+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:11:07,049 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:11:07.050+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:11:07.049+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:11:07.051+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:11:07,051 | WARNING | Some records have missing merchant names
+[2026-12-11T15:11:07.052+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:11:07.051+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:11:07.053+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:11:07,053 | ERROR | Database connection failed
+[2026-12-11T15:11:07.054+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:11:07.053+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:11:07.054+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:11:07,054 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:11:07.055+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:11:07.054+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:11:07.056+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:11:07.070+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.630 seconds
+[2026-12-11T15:11:37.839+0000] {processor.py:186} INFO - Started process (PID=615) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:11:37.841+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:11:37.844+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:11:37.844+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:11:38.450+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:11:38,449 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:11:38.451+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:11:38.449+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:11:38.452+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:11:38,452 | WARNING | Some records have missing merchant names
+[2026-12-11T15:11:38.453+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:11:38.452+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:11:38.453+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:11:38,453 | ERROR | Database connection failed
+[2026-12-11T15:11:38.454+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:11:38.453+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:11:38.455+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:11:38,455 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:11:38.456+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:11:38.455+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:11:38.457+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:11:38.471+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.641 seconds
+[2026-12-11T15:12:09.252+0000] {processor.py:186} INFO - Started process (PID=627) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:12:09.254+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:12:09.258+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:12:09.257+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:12:09.836+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:12:09,836 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:12:09.837+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:12:09.836+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:12:09.838+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:12:09,838 | WARNING | Some records have missing merchant names
+[2026-12-11T15:12:09.838+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:12:09.838+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:12:09.839+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:12:09,839 | ERROR | Database connection failed
+[2026-12-11T15:12:09.840+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:12:09.839+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:12:09.842+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:12:09,841 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:12:09.843+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:12:09.841+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:12:09.844+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:12:09.857+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.616 seconds
+[2026-12-11T15:12:40.633+0000] {processor.py:186} INFO - Started process (PID=639) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:12:40.635+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:12:40.639+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:12:40.638+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:12:41.266+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:12:41,265 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:12:41.267+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:12:41.265+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:12:41.268+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:12:41,267 | WARNING | Some records have missing merchant names
+[2026-12-11T15:12:41.268+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:12:41.267+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:12:41.269+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:12:41,269 | ERROR | Database connection failed
+[2026-12-11T15:12:41.270+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:12:41.269+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:12:41.271+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:12:41,271 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:12:41.272+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:12:41.271+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:12:41.272+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:12:41.288+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.665 seconds
+[2026-12-11T15:13:12.094+0000] {processor.py:186} INFO - Started process (PID=651) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:13:12.097+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:13:12.103+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:13:12.103+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:13:12.805+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:13:12,805 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:13:12.807+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:13:12.805+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:13:12.807+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:13:12,807 | WARNING | Some records have missing merchant names
+[2026-12-11T15:13:12.808+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:13:12.807+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:13:12.809+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:13:12,809 | ERROR | Database connection failed
+[2026-12-11T15:13:12.810+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:13:12.809+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:13:12.811+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:13:12,811 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:13:12.811+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:13:12.811+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:13:12.812+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:13:12.827+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.746 seconds
+[2026-12-11T15:13:43.538+0000] {processor.py:186} INFO - Started process (PID=663) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:13:43.542+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:13:43.548+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:13:43.547+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:13:44.502+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:13:44,502 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:13:44.504+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:13:44.502+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:13:44.505+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:13:44,505 | WARNING | Some records have missing merchant names
+[2026-12-11T15:13:44.507+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:13:44.505+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:13:44.508+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:13:44,508 | ERROR | Database connection failed
+[2026-12-11T15:13:44.510+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:13:44.508+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:13:44.511+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:13:44,511 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:13:44.513+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:13:44.511+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:13:44.514+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:13:44.541+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 1.016 seconds
+[2026-12-11T15:14:15.274+0000] {processor.py:186} INFO - Started process (PID=675) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:14:15.276+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:14:15.284+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:14:15.283+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:14:16.195+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:14:16,195 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:14:16.197+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:14:16.195+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:14:16.199+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:14:16,198 | WARNING | Some records have missing merchant names
+[2026-12-11T15:14:16.200+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:14:16.198+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:14:16.200+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:14:16,200 | ERROR | Database connection failed
+[2026-12-11T15:14:16.201+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:14:16.200+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:14:16.202+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:14:16,202 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:14:16.203+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:14:16.202+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:14:16.204+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:14:16.220+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.960 seconds
+[2026-12-11T15:14:46.952+0000] {processor.py:186} INFO - Started process (PID=687) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:14:46.954+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:14:46.958+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:14:46.958+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:14:47.586+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:14:47,586 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:14:47.587+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:14:47.586+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:14:47.588+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:14:47,588 | WARNING | Some records have missing merchant names
+[2026-12-11T15:14:47.589+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:14:47.588+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:14:47.590+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:14:47,590 | ERROR | Database connection failed
+[2026-12-11T15:14:47.591+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:14:47.590+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:14:47.592+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:14:47,592 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:14:47.593+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:14:47.592+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:14:47.594+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:14:47.608+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.666 seconds
+[2026-12-11T15:15:18.277+0000] {processor.py:186} INFO - Started process (PID=699) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:15:18.280+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:15:18.287+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:15:18.286+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:15:19.008+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:15:19,007 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:15:19.009+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:15:19.007+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:15:19.011+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:15:19,011 | WARNING | Some records have missing merchant names
+[2026-12-11T15:15:19.013+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:15:19.011+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:15:19.014+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:15:19,014 | ERROR | Database connection failed
+[2026-12-11T15:15:19.016+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:15:19.014+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:15:19.018+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:15:19,017 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:15:19.019+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:15:19.017+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:15:19.021+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:15:19.062+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.797 seconds
+[2026-12-11T15:15:49.685+0000] {processor.py:186} INFO - Started process (PID=711) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:15:49.687+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:15:49.692+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:15:49.691+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:15:50.310+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:15:50,309 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:15:50.311+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:15:50.309+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:15:50.312+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:15:50,312 | WARNING | Some records have missing merchant names
+[2026-12-11T15:15:50.313+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:15:50.312+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:15:50.314+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:15:50,314 | ERROR | Database connection failed
+[2026-12-11T15:15:50.315+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:15:50.314+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:15:50.316+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:15:50,315 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:15:50.316+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:15:50.315+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:15:50.317+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:15:50.332+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.658 seconds
+[2026-12-11T15:16:21.052+0000] {processor.py:186} INFO - Started process (PID=723) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:16:21.058+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:16:21.070+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:16:21.069+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:16:21.749+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:16:21,749 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:16:21.751+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:16:21.749+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:16:21.752+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:16:21,751 | WARNING | Some records have missing merchant names
+[2026-12-11T15:16:21.753+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:16:21.751+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:16:21.754+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:16:21,753 | ERROR | Database connection failed
+[2026-12-11T15:16:21.755+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:16:21.753+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:16:21.756+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:16:21,756 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:16:21.757+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:16:21.756+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:16:21.758+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:16:21.776+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.753 seconds
+[2026-12-11T15:16:52.373+0000] {processor.py:186} INFO - Started process (PID=735) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:16:52.376+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:16:52.382+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:16:52.382+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:16:53.073+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:16:53,073 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:16:53.074+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:16:53.073+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:16:53.075+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:16:53,075 | WARNING | Some records have missing merchant names
+[2026-12-11T15:16:53.076+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:16:53.075+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:16:53.076+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:16:53,076 | ERROR | Database connection failed
+[2026-12-11T15:16:53.077+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:16:53.076+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:16:53.078+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:16:53,078 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:16:53.079+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:16:53.078+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:16:53.080+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:16:53.095+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.739 seconds
+[2026-12-11T15:17:23.842+0000] {processor.py:186} INFO - Started process (PID=747) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:17:23.844+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:17:23.849+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:17:23.848+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:17:24.501+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:17:24,501 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:17:24.502+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:17:24.501+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:17:24.503+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:17:24,503 | WARNING | Some records have missing merchant names
+[2026-12-11T15:17:24.504+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:17:24.503+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:17:24.505+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:17:24,505 | ERROR | Database connection failed
+[2026-12-11T15:17:24.506+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:17:24.505+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:17:24.506+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:17:24,506 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:17:24.507+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:17:24.506+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:17:24.508+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:17:24.522+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.692 seconds
+[2026-12-11T15:17:55.373+0000] {processor.py:186} INFO - Started process (PID=759) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:17:55.376+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:17:55.383+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:17:55.382+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:17:56.558+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:17:56,557 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:17:56.561+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:17:56.557+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:17:56.563+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:17:56,563 | WARNING | Some records have missing merchant names
+[2026-12-11T15:17:56.567+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:17:56.563+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:17:56.569+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:17:56,568 | ERROR | Database connection failed
+[2026-12-11T15:17:56.570+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:17:56.568+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:17:56.573+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:17:56,572 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:17:56.576+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:17:56.572+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:17:56.577+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:17:56.608+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 1.250 seconds
+[2026-12-11T15:18:27.248+0000] {processor.py:186} INFO - Started process (PID=771) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:18:27.251+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:18:27.256+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:18:27.255+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:18:28.289+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:18:28,289 | INFO | Starting bank ETL pipeline
+[2026-12-11T15:18:28.290+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:18:28.289+0000] {etl.py:14} INFO - Starting bank ETL pipeline
+[2026-12-11T15:18:28.291+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:18:28,291 | WARNING | Some records have missing merchant names
+[2026-12-11T15:18:28.292+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:18:28.291+0000] {etl.py:15} WARNING - Some records have missing merchant names
+[2026-12-11T15:18:28.293+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:18:28,293 | ERROR | Database connection failed
+[2026-12-11T15:18:28.294+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:18:28.293+0000] {etl.py:16} ERROR - Database connection failed
+[2026-12-11T15:18:28.295+0000] {logging_mixin.py:190} INFO - 2026-12-11 15:18:28,294 | CRITICAL | ETL pipeline terminated unexpectedly
+[2026-12-11T15:18:28.296+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:18:28.294+0000] {etl.py:17} CRITICAL - ETL pipeline terminated unexpectedly
+[2026-12-11T15:18:28.296+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:18:28.310+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 1.071 seconds
+[2026-12-11T15:19:40.865+0000] {processor.py:186} INFO - Started process (PID=164) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:19:40.868+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:19:40.876+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:19:40.875+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:19:43.613+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:19:43.608+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:19:43.615+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:19:43.648+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 2.799 seconds
+[2026-12-11T15:20:14.164+0000] {processor.py:186} INFO - Started process (PID=188) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:20:14.173+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:20:14.189+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:20:14.186+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:20:15.387+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:20:15.382+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:20:15.389+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:20:15.409+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 1.298 seconds
+[2026-12-11T15:20:45.975+0000] {processor.py:186} INFO - Started process (PID=206) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:20:45.978+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:20:45.983+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:20:45.982+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:20:46.812+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:20:46.806+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:20:46.814+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:20:46.839+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.878 seconds
+[2026-12-11T15:21:17.445+0000] {processor.py:186} INFO - Started process (PID=224) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:21:17.450+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:21:17.460+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:21:17.459+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:21:18.270+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:21:18.264+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:21:18.272+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:21:18.303+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.886 seconds
+[2026-12-11T15:21:48.780+0000] {processor.py:186} INFO - Started process (PID=240) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:21:48.783+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:21:48.789+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:21:48.788+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:21:49.667+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:21:49.661+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:21:49.669+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:21:49.696+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.928 seconds
+[2026-12-11T15:22:20.414+0000] {processor.py:186} INFO - Started process (PID=252) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:22:20.417+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:22:20.422+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:22:20.422+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:22:21.261+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:22:21.255+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:22:21.264+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:22:21.291+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.895 seconds
+[2026-12-11T15:22:37.634+0000] {processor.py:186} INFO - Started process (PID=264) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:22:37.637+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:22:37.643+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:22:37.642+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:22:38.338+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:22:38.333+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:22:38.340+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:22:38.367+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.745 seconds
+[2026-12-11T15:22:51.930+0000] {processor.py:186} INFO - Started process (PID=274) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:22:51.932+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:22:51.936+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:22:51.935+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:22:52.714+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:22:52.709+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:22:52.716+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:22:52.740+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.817 seconds
+[2026-12-11T15:23:19.330+0000] {processor.py:186} INFO - Started process (PID=282) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:23:19.332+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:23:19.338+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:23:19.337+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:23:20.219+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:23:20.214+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:23:20.222+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:23:20.242+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.922 seconds
+[2026-12-11T15:23:51.198+0000] {processor.py:186} INFO - Started process (PID=300) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:23:51.201+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:23:51.207+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:23:51.206+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:23:51.850+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:23:51.842+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:23:51.854+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:23:51.884+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.699 seconds
+[2026-12-11T15:24:22.354+0000] {processor.py:186} INFO - Started process (PID=312) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:24:22.356+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:24:22.360+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:24:22.359+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:24:23.012+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:24:23.005+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:24:23.014+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:24:23.037+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.690 seconds
+[2026-12-11T15:24:53.481+0000] {processor.py:186} INFO - Started process (PID=324) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:24:53.483+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:24:53.489+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:24:53.488+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:24:54.359+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:24:54.352+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:24:54.361+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:24:54.384+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.917 seconds
+[2026-12-11T15:25:25.350+0000] {processor.py:186} INFO - Started process (PID=336) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:25:25.352+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:25:25.356+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:25:25.356+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:25:25.967+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:25:25.961+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:25:25.970+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:25:25.991+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.650 seconds
+[2026-12-11T15:25:56.148+0000] {processor.py:186} INFO - Started process (PID=348) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:25:56.151+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:25:56.156+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:25:56.156+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:25:56.932+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:25:56.923+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:25:56.936+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:25:56.959+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.824 seconds
+[2026-12-11T15:26:27.259+0000] {processor.py:186} INFO - Started process (PID=360) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:26:27.261+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:26:27.267+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:26:27.266+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:26:27.897+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:26:27.887+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:26:27.901+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:26:27.927+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.679 seconds
+[2026-12-11T15:26:58.351+0000] {processor.py:186} INFO - Started process (PID=376) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:26:58.352+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:26:58.357+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:26:58.356+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:26:59.044+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:26:59.038+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:26:59.046+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:26:59.069+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.728 seconds
+[2026-12-11T15:27:29.396+0000] {processor.py:186} INFO - Started process (PID=388) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:27:29.398+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:27:29.402+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:27:29.402+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:27:30.027+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:27:30.022+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:27:30.030+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:27:30.051+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.665 seconds
+[2026-12-11T15:28:00.643+0000] {processor.py:186} INFO - Started process (PID=400) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:28:00.647+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:28:00.658+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:28:00.651+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py
+[2026-12-11T15:28:01.490+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:28:01.484+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl.py", line 8, in <module>
+    from dags.messages import send_failure_alert
+ModuleNotFoundError: No module named 'dags'
+[2026-12-11T15:28:01.493+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl.py
+[2026-12-11T15:28:01.521+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl.py took 0.911 seconds
+[2026-12-11T15:28:31.922+0000] {processor.py:186} INFO - Started process (PID=412) to work on /opt/airflow/dags/etl.py
+[2026-12-11T15:28:31.925+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl.py for tasks to queue
+[2026-12-11T15:28:31.931+0000] {logging_mixin.py:190} INFO - [2026-12-11T15:28:31.930+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl.py

@@ -4,19 +4,29 @@ import psycopg2
 from psycopg2 import sql
 from dotenv import load_dotenv
 import os
+import logging
+from dags.messages import send_failure_alert 
 
+#cinfigure logging
+from dags.logging_config import setup_logging
 
+logger = setup_logging()
+logger.info("Starting bank ETL pipeline")
+logger.warning("Some records have missing merchant names")
+logger.error("Database connection failed")
+logger.critical("ETL pipeline terminated unexpectedly")
 
 def extract_data(file_path):
     try:
-        df = pd.read_csv(file_path)
-        return df
+        if not os.path.exists(file_path):
+            logger.error(f"File not found: {file_path}")
+            return None
+        else:
+            df = pd.read_csv(file_path)
+            return df
     except Exception as e:
-        print(f"Error extracting data: {e}")
+        logger.error(f"Error extracting data: {e}")
         return None
-file_path = r"C:\Users\user\Downloads\fintrust_bank_transactions.csv"
-raw_data = extract_data(file_path)
-#print(raw_data.head(10))
 
 #transformation
 
@@ -32,16 +42,17 @@ def transform_data(df, output_file_path):
         df['transaction_year_month'] = df['transaction_date'].dt.to_period('M')
         #standardize transaction_status
         df['status'] = df['status'].str.capitalize()
-
+        #remove duplicates based on transaction_id
+        df.drop_duplicates(subset='transaction_id', keep='first', inplace=True)
+        #ensure numeric columns are numeric
+        numeric_columns = ['amount', 'risk_score', 'balance_before', 'balance_after']
+        for col in numeric_columns:
+            df[col] = pd.to_numeric(df[col], errors='coerce')   
         #save the transformed data to a new CSV file
         df.to_csv(output_file_path, index=False)    
-        print(f"Transformed data saved to {output_file_path}")
+        logger.info(f"Transformed data saved to {output_file_path}")
     except Exception as e:
-        print(f"Error transforming data: {e}")
-
-output_file_path = r"C:\Users\user\Downloads\transformed_transactions.csv"
-transform_data(raw_data, output_file_path) 
-
+        logger.error(f"Error transforming data: {e}")
 
 def load_data(output_file_path, db_config, table_name):
     conn = None
@@ -51,11 +62,11 @@ def load_data(output_file_path, db_config, table_name):
         df = pd.read_csv(output_file_path)
 
         if df.empty:
-            print("The transformed CSV file is empty. Nothing to load.")
+            logger.info("The transformed CSV file is empty. Nothing to load.")
             return
 
-        print(f"File loaded: {output_file_path}")
-        print(f"Records found in CSV: {len(df)}")
+        logger.info(f"File loaded: {output_file_path}")
+        logger.info(f"Records found in CSV: {len(df)}")
 
         # Connect to PostgreSQL
         conn = psycopg2.connect(**db_config)
@@ -69,8 +80,8 @@ def load_data(output_file_path, db_config, table_name):
 
             database_name, schema_name = cursor.fetchone()
 
-            print(f"Connected database: {database_name}")
-            print(f"Database schema: {schema_name}")
+            logger.info(f"Connected database: {database_name}")
+            logger.info(f"Database schema: {schema_name}")
 
             # Create table if it does not exist
             columns = list(df.columns)
@@ -89,7 +100,8 @@ def load_data(output_file_path, db_config, table_name):
 
             # Prepare insert query
             insert_query = sql.SQL(
-                "INSERT INTO {} ({}) VALUES ({})"
+                "INSERT INTO {} ({}) VALUES ({})" \
+                #"ON CONFLICT (transaction_id) DO NOTHING"
             ).format(
                 sql.Identifier(table_name),
                 sql.SQL(', ').join(
@@ -124,32 +136,71 @@ def load_data(output_file_path, db_config, table_name):
 
             total_records = cursor.fetchone()[0]
 
-        print("--------------------------------")
-        print("ETL LOAD COMPLETED")
-        print(f"Records processed: {len(records)}")
-        print(f"Records currently in table: {total_records}")
-        print(f"Database: {database_name}")
-        print(f"Table: {schema_name}.{table_name}")
-        print("--------------------------------")
+        logger.info("--------------------------------")
+        logger.info("ETL LOAD COMPLETED")
+        logger.info(f"Records processed: {len(records)}")
+        logger.info(f"Records currently in table: {total_records}")
+        logger.info(f"Database: {database_name}")
+        logger.info(f"Table: {schema_name}.{table_name}")
+        logger.info("--------------------------------")
 
     except Exception as e:
         if conn:
             conn.rollback()
 
-        print(f"Error loading data: {e}")
+        logger.error(f"Error loading data: {e}")
+        raise Exception(f"Error loading data: {e}")
 
     finally:
         if conn:
             conn.close()
-            print("Database connection closed.")
+            logger.info("Database connection closed.")
 #call lod_data function with the output file path and database configuration
 
-if __name__ == "__main__":
-    load_dotenv()  # Load environment variables from .env file  
+def run_etl():
+
+    load_dotenv()
+
     db_config = {
         "host": os.getenv("DB_HOST"),
-        "database": os.getenv("DB_NAME"),
-        "user": os.getenv("DB_USERNAME"),
-        "password": os.getenv("DB_PASSWORD"),
-        "port": os.getenv("DB_PORT")}
-    load_data(output_file_path, db_config, "transactions")
+        "database": os.getenv("POSTGRES_DB"),
+        "user": os.getenv("POSTGRES_USER"),
+        "password": os.getenv("POSTGRES_PASSWORD"),
+        "port": os.getenv("DB_PORT")
+    }
+
+    try:
+        logger.info("Starting Bank ETL Pipeline")
+
+        file_path = "/opt/airflow/dags/data/fintrust_bank_transactions.csv"
+
+        output_file_path = "/opt/airflow/dags/data/transformed_transactions.csv"
+
+        # Extraction
+        raw_data = extract_data(file_path)
+
+        if raw_data is None or raw_data.empty:
+            raise ValueError("No data extracted")
+
+        # Transformation
+        transform_data(raw_data, output_file_path)
+
+        # Loading
+        load_data(output_file_path, db_config, "transactions")
+
+        logger.info("ETL pipeline completed successfully")
+
+    except Exception as e:
+
+        logger.exception("ETL Pipeline Failed")
+
+        """send_failure_alert(
+            stage="Bank Transactions ETL",
+            error_message=str(e),
+            error_time=datetime.now()
+        )"""
+
+        raise
+
+if __name__ == "__main__":
+    run_etl()
